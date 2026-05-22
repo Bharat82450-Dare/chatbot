@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Campus Companion Chatbot</title>
+
+<style>
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+
+.chat-header {
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background: #f9fafb;
+}
+
+.message {
+  margin-bottom: 14px;
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.user {
+  background: #2563eb;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 2px;
+}
+
+.bot {
+  background: #e5e7eb;
+  color: #111827;
+  margin-right: auto;
+  border-bottom-left-radius: 2px;
+}
+
+.sources {
+  font-size: 12px;
+  margin-top: 6px;
+  opacity: 0.7;
+}
+
+.chat-input {
+  border-top: 1px solid #e5e7eb;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+.chat-input button {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background: #1e40af;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+  <div class="chat-header">
+    🎓 Campus Companion Chatbot
+  </div>
+
+  <div id="messages" class="chat-messages"></div>
+
+  <div class="chat-input">
+    <input id="query" placeholder="Ask something like: When is DBMS lab for TY CSE?" />
+    <button onclick="ask()">Send</button>
+  </div>
+
+</div>
+
+<script>
+const API = "http://127.0.0.1:8000/chat";
+const messagesDiv = document.getElementById("messages");
+
+function addMessage(text, type, sources = []) {
+  const msg = document.createElement("div");
+  msg.className = `message ${type}`;
+  msg.innerHTML = text;
+
+  if (sources.length && type === "bot") {
+    const src = document.createElement("div");
+    src.className = "sources";
+    src.innerText = "Sources: " + sources.join(", ");
+    msg.appendChild(src);
+  }
+
+  messagesDiv.appendChild(msg);
+  messagesDiv.scrollTop = messagesDiv.scrollHeight;
+}
+
+async function ask() {
+  const input = document.getElementById("query");
+  const query = input.value.trim();
+  if (!query) return;
+
+  // show user message
+  addMessage(query, "user");
+  input.value = "";
+
+  // thinking message
+  const thinking = document.createElement("div");
+  thinking.className = "message bot";
+  thinking.innerText = "⏳ Thinking...";
+  messagesDiv.appendChild(thinking);
+  messagesDiv.scrollTop = messagesDiv.scrollHeight;
+
+  try {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ user_id: "u1", query })
+    });
+
+    const data = await res.json();
+
+    thinking.remove();
+    addMessage(data.answer, "bot", data.sources || []);
+
+  } catch (err) {
+    thinking.remove();
+    addMessage("❌ Error connecting to server", "bot");
+    console.error(err);
+  }
+}
+</script>
+
+</body>
+</html>

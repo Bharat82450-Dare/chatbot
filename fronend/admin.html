@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Campus Companion – Admin Panel</title>
+
+<style>
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #e0ecff, #f7fbff);
+    padding: 40px;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: auto;
+  }
+
+  fieldset {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  }
+
+  legend {
+    font-weight: 600;
+    padding: 0 12px;
+    color: #2563eb;
+    font-size: 16px;
+  }
+
+  h4 {
+    margin: 16px 0 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  select, input, textarea {
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 90px;
+  }
+
+  button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 11px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #1e40af;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 5px;
+  }
+
+  .checkbox-group label {
+    font-size: 14px;
+  }
+
+  .time-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Campus Companion – Admin Panel</h2>
+
+<h4>Select Update Type</h4>
+<select id="mode" onchange="handleMode()">
+  <option value="">-- Select --</option>
+  <option value="timetable">Timetable</option>
+  <option value="event">Event</option>
+</select>
+
+<!-- ================= TIMETABLE ================= -->
+
+<fieldset id="timetableBox" class="hidden">
+<legend>Timetable Entry</legend>
+
+<h4>Branch</h4>
+<select id="branch">
+  <option>CSE</option><option>SE</option><option>AIDS</option>
+  <option>CIVIL</option><option>ENTC</option>
+</select>
+
+<h4>Year</h4>
+<select id="year" onchange="showDivision()">
+  <option>FY</option><option>SY</option>
+  <option>TY</option><option>LY</option>
+</select>
+
+<h4 id="divisionLabel" class="hidden">Division</h4>
+<select id="division" class="hidden" onchange="showType()">
+  <option>A</option><option>B</option>
+  <option>C</option><option>D</option>
+</select>
+
+<h4 id="typeLabel" class="hidden">Class Type</h4>
+<select id="type" class="hidden" onchange="showSection()">
+  <option value="theory">Theory</option>
+  <option value="lab">Lab</option>
+</select>
+
+<h4 id="sectionLabel" class="hidden">Section</h4>
+<select id="section" class="hidden">
+  <option>A1</option><option>A2</option>
+  <option>A3</option><option>A4</option>
+  <option>B1</option><option>B2</option>
+</select>
+
+<h4>Day</h4>
+<select id="day">
+  <option>Monday</option><option>Tuesday</option>
+  <option>Wednesday</option><option>Thursday</option>
+  <option>Friday</option>
+</select>
+
+<h4>Time</h4>
+<div class="time-row">
+  <input type="time" id="startTime">
+  <span>to</span>
+  <input type="time" id="endTime">
+</div>
+
+<h4>Subject Name</h4>
+<input id="subject">
+
+<h4>Room / Lab Number</h4>
+<input id="room">
+
+<button onclick="submitTimetable()">Save Timetable</button>
+</fieldset>
+
+<!-- ================= EVENT ================= -->
+
+<fieldset id="eventBox" class="hidden">
+<legend>Event Entry</legend>
+
+<h4>Event Name</h4>
+<input id="eventTitle">
+
+<h4>Organised By</h4>
+<input id="organizedBy">
+
+<h4>Applicable Branches</h4>
+<div class="checkbox-group">
+  <label><input type="checkbox" value="CSE"> CSE</label>
+  <label><input type="checkbox" value="SE"> SE</label>
+  <label><input type="checkbox" value="AIDS"> AIDS</label>
+  <label><input type="checkbox" value="ENTC"> ENTC</label>
+</div>
+
+<h4>Applicable Years</h4>
+<div class="checkbox-group">
+  <label><input type="checkbox" value="FY"> FY</label>
+  <label><input type="checkbox" value="SY"> SY</label>
+  <label><input type="checkbox" value="TY"> TY</label>
+  <label><input type="checkbox" value="LY"> LY</label>
+</div>
+
+<h4>Date & Time</h4>
+<input type="date" id="eventDate">
+<input type="time" id="eventTime">
+
+<h4>Event Description</h4>
+<textarea id="eventDesc"></textarea>
+
+<button onclick="submitEvent()">Save Event</button>
+</fieldset>
+
+</div>
+
+<script>
+const API = "http://127.0.0.1:8000";
+
+function handleMode() {
+  timetableBox.classList.add("hidden");
+  eventBox.classList.add("hidden");
+  if (mode.value === "timetable") timetableBox.classList.remove("hidden");
+  if (mode.value === "event") eventBox.classList.remove("hidden");
+}
+
+function showDivision() {
+  division.classList.remove("hidden");
+  divisionLabel.classList.remove("hidden");
+}
+
+function showType() {
+  type.classList.remove("hidden");
+  typeLabel.classList.remove("hidden");
+}
+
+function showSection() {
+  const isLab = type.value === "lab";
+  section.classList.toggle("hidden", !isLab);
+  sectionLabel.classList.toggle("hidden", !isLab);
+}
+
+async function submitTimetable() {
+  try {
+    const res = await fetch(`${API}/admin/add-timetable`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        branch: branch.value,
+        year: year.value,
+        division: division.value,
+        section: type.value === "lab" ? section.value : "ALL",
+        subject: subject.value,
+        type: type.value,
+        day: day.value,
+        time: `${startTime.value}-${endTime.value}`,
+        room: room.value
+      })
+    });
+
+    if (!res.ok) throw new Error();
+    alert("Timetable saved successfully");
+
+  } catch {
+    alert("Error saving timetable");
+  }
+}
+
+async function submitEvent() {
+  try {
+    const branches = [...document.querySelectorAll('#eventBox input[type=checkbox]')]
+      .filter(cb => cb.checked && ["CSE","SE","AIDS","ENTC"].includes(cb.value))
+      .map(cb => cb.value);
+
+    const years = [...document.querySelectorAll('#eventBox input[type=checkbox]')]
+      .filter(cb => cb.checked && ["FY","SY","TY","LY"].includes(cb.value))
+      .map(cb => cb.value);
+
+    const res = await fetch(`${API}/admin/add-event`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        title: eventTitle.value,
+        organized_by: organizedBy.value,
+        branches,
+        years,
+        date: eventDate.value,
+        time: eventTime.value,
+        description: eventDesc.value
+      })
+    });
+
+    if (!res.ok) throw new Error();
+    alert("Event saved successfully");
+
+  } catch {
+    alert("Error saving event");
+  }
+}
+</script>
+
+</body>
+</html>

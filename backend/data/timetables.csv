@@ -1,0 +1,55 @@
+doc_id,title,branch,year,division,section,subject,type,day,time,room,content,last_updated
+t_099700,dbms theory,CSE,FY,A,ALL,dbms,theory,15,10,h306,dbms theory for FY CSE Division A Section ALL on 15 10 in h306,2026-02-05
+t_b06791,dbms lab,CSE,TY,C,A4,dbms,lab,Wednesday,08:30-09:20,h307,dbms lab for TY CSE Division C Section A4 on Wednesday 08:30-09:20 in h307,2026-02-06
+t_6a8626,ecd theory,SE,TY,C,ALL,ecd,theory,Tuesday,04:01-19:02,h301,ecd theory for TY SE Division C Section ALL on Tuesday 04:01-19:02 in h301,2026-02-06
+t_2b959e,math theory,AIDS,FY,B,ALL,math,theory,Wednesday,01:20-06:19,a102,math theory for FY AIDS Division B Section ALL on Wednesday 01:20-06:19 in a102,2026-02-06
+t_c73cda,dbms lab,AIDS,FY,C,C3,dbms,lab,Tuesday,08:40-09:40,d301,dbms lab for FY AIDS Division C Section C3 on Tuesday 08:40-09:40 in d301,2026-02-06
+t_fec4dd,math ,CSE,SY,B,ALL,math,,Wednesday,05:15-06:15,h202,math  for SY CSE Division B Section ALL on Wednesday 05:15-06:15 in h202,2026-02-06
+t_c85bd2,Integrated Testing theory,CSE,TY,A,ALL,Integrated Testing,theory,Tuesday,10:00-11:00,402,Integrated Testing theory for TY CSE Division A Section ALL on Tuesday 10:00-11:00 in 402,2026-04-07
+t_1b23f3,PEC lab,CSE,TY,B,ALL,PEC,lab,Monday,08:30-10:20,,PEC lab for TY CSE Division B Section ALL on Monday 08:30-10:20 in various/none,2026-04-10
+t_2bc0d7,PEC theory,CSE,TY,B,ALL,PEC,theory,Monday,10:30-12:20,,PEC theory for TY CSE Division B Section ALL on Monday 10:30-12:20 in various/none,2026-04-10
+t_530e51,F3 lab,CSE,TY,B,B1,F3,lab,Monday,13:15-15:05,H302,F3 lab for TY CSE Division B Section B1 on Monday 13:15-15:05 in H302,2026-04-10
+t_25677b,F3 lab,CSE,TY,B,B2,F3,lab,Monday,13:15-15:05,H302,F3 lab for TY CSE Division B Section B2 on Monday 13:15-15:05 in H302,2026-04-10
+t_0b1b61,F7 lab,CSE,TY,B,B3,F7,lab,Monday,13:15-15:05,H301,F7 lab for TY CSE Division B Section B3 on Monday 13:15-15:05 in H301,2026-04-10
+t_eac548,F7 lab,CSE,TY,B,B4,F7,lab,Monday,13:15-15:05,H301,F7 lab for TY CSE Division B Section B4 on Monday 13:15-15:05 in H301,2026-04-10
+t_edb5a6,F3 lab,CSE,TY,B,B3,F3,lab,Monday,15:10-16:50,H302,F3 lab for TY CSE Division B Section B3 on Monday 15:10-16:50 in H302,2026-04-10
+t_9a6dbc,F3 lab,CSE,TY,B,B4,F3,lab,Monday,15:10-16:50,H302,F3 lab for TY CSE Division B Section B4 on Monday 15:10-16:50 in H302,2026-04-10
+t_d155c8,F7 lab,CSE,TY,B,B1,F7,lab,Monday,15:10-16:50,H301,F7 lab for TY CSE Division B Section B1 on Monday 15:10-16:50 in H301,2026-04-10
+t_3ce0e4,F7 lab,CSE,TY,B,B2,F7,lab,Monday,15:10-16:50,H301,F7 lab for TY CSE Division B Section B2 on Monday 15:10-16:50 in H301,2026-04-10
+t_267199,MDM lab,CSE,TY,B,ALL,MDM,lab,Tuesday,08:30-10:20,,MDM lab for TY CSE Division B Section ALL on Tuesday 08:30-10:20 in various/none,2026-04-10
+t_d42d1f,SE theory,CSE,TY,B,ALL,SE,theory,Tuesday,10:30-11:25,H302,SE theory for TY CSE Division B Section ALL on Tuesday 10:30-11:25 in H302,2026-04-10
+t_8d3ff6,DAA theory,CSE,TY,B,ALL,DAA,theory,Tuesday,12:20-13:15,H302,DAA theory for TY CSE Division B Section ALL on Tuesday 12:20-13:15 in H302,2026-04-10
+t_87e4f7,SE lab,CSE,TY,B,B1,SE,lab,Tuesday,13:15-15:05,H306B,SE lab for TY CSE Division B Section B1 on Tuesday 13:15-15:05 in H306B,2026-04-10
+t_c73bc1,SE lab,CSE,TY,B,B2,SE,lab,Tuesday,13:15-15:05,H207A,SE lab for TY CSE Division B Section B2 on Tuesday 13:15-15:05 in H207A,2026-04-10
+t_90a52f,DAA lab,CSE,TY,B,B3,DAA,lab,Tuesday,13:15-15:05,H207B,DAA lab for TY CSE Division B Section B3 on Tuesday 13:15-15:05 in H207B,2026-04-10
+t_e25149,DAA lab,CSE,TY,B,B4,DAA,lab,Tuesday,13:15-15:05,H204A,DAA lab for TY CSE Division B Section B4 on Tuesday 13:15-15:05 in H204A,2026-04-10
+t_0be549,LA2 lab,CSE,TY,B,ALL,LA2,lab,Tuesday,15:10-16:50,H306D,LA2 lab for TY CSE Division B Section ALL on Tuesday 15:10-16:50 in H306D,2026-04-10
+t_d8f97d,CS3 lab,CSE,TY,B,ALL,CS3,lab,Tuesday,15:10-16:50,H306A,CS3 lab for TY CSE Division B Section ALL on Tuesday 15:10-16:50 in H306A,2026-04-10
+t_17a7da,NLP2 lab,CSE,TY,B,ALL,NLP2,lab,Tuesday,15:10-16:50,H305,NLP2 lab for TY CSE Division B Section ALL on Tuesday 15:10-16:50 in H305,2026-04-10
+t_e1381b,MDM theory,CSE,TY,B,ALL,MDM,theory,Wednesday,08:30-10:20,,MDM theory for TY CSE Division B Section ALL on Wednesday 08:30-10:20 in various/none,2026-04-10
+t_9e6a2d,SE theory,CSE,TY,B,ALL,SE,theory,Wednesday,10:30-11:25,H303,SE theory for TY CSE Division B Section ALL on Wednesday 10:30-11:25 in H303,2026-04-10
+t_70778a,DAA theory,CSE,TY,B,ALL,DAA,theory,Wednesday,12:20-13:15,H303,DAA theory for TY CSE Division B Section ALL on Wednesday 12:20-13:15 in H303,2026-04-10
+t_74be42,PROJECT lab,CSE,TY,B,ALL,PROJECT,lab,Wednesday,13:15-15:05,,PROJECT lab for TY CSE Division B Section ALL on Wednesday 13:15-15:05 in various/none,2026-04-10
+t_3211a6,PROBLEM SOLVING lab,CSE,TY,B,ALL,PROBLEM SOLVING,lab,Wednesday,15:10-16:50,,PROBLEM SOLVING lab for TY CSE Division B Section ALL on Wednesday 15:10-16:50 in various/none,2026-04-10
+t_82383d,MDM lab,CSE,TY,B,ALL,MDM,lab,Thursday,08:30-10:20,,MDM lab for TY CSE Division B Section ALL on Thursday 08:30-10:20 in various/none,2026-04-10
+t_37a055,PEC theory,CSE,TY,B,ALL,PEC,theory,Thursday,10:30-11:25,,PEC theory for TY CSE Division B Section ALL on Thursday 10:30-11:25 in various/none,2026-04-10
+t_b614ae,SE theory,CSE,TY,B,ALL,SE,theory,Thursday,12:20-13:15,H303,SE theory for TY CSE Division B Section ALL on Thursday 12:20-13:15 in H303,2026-04-10
+t_67b28b,DAA lab,CSE,TY,B,B1,DAA,lab,Thursday,13:15-15:05,H207B,DAA lab for TY CSE Division B Section B1 on Thursday 13:15-15:05 in H207B,2026-04-10
+t_cd3f29,DAA lab,CSE,TY,B,B2,DAA,lab,Thursday,13:15-15:05,H204A,DAA lab for TY CSE Division B Section B2 on Thursday 13:15-15:05 in H204A,2026-04-10
+t_b047cb,SE lab,CSE,TY,B,B3,SE,lab,Thursday,13:15-15:05,H306B,SE lab for TY CSE Division B Section B3 on Thursday 13:15-15:05 in H306B,2026-04-10
+t_de8ca6,SE lab,CSE,TY,B,B4,SE,lab,Thursday,13:15-15:05,H207A,SE lab for TY CSE Division B Section B4 on Thursday 13:15-15:05 in H207A,2026-04-10
+t_c00745,DAA theory,CSE,TY,B,ALL,DAA,theory,Thursday,15:10-16:00,H303,DAA theory for TY CSE Division B Section ALL on Thursday 15:10-16:00 in H303,2026-04-10
+t_1b316f,OFFICE HOURS lab,CSE,TY,B,ALL,OFFICE HOURS,lab,Thursday,16:00-16:50,,OFFICE HOURS lab for TY CSE Division B Section ALL on Thursday 16:00-16:50 in various/none,2026-04-10
+t_2bad30,LA2 lab,CSE,TY,B,ALL,LA2,lab,Friday,08:30-10:20,H304B,LA2 lab for TY CSE Division B Section ALL on Friday 08:30-10:20 in H304B,2026-04-10
+t_cd8a58,CS3 lab,CSE,TY,B,ALL,CS3,lab,Friday,08:30-10:20,H306C,CS3 lab for TY CSE Division B Section ALL on Friday 08:30-10:20 in H306C,2026-04-10
+t_fa99b2,NLP2 lab,CSE,TY,B,ALL,NLP2,lab,Friday,08:30-10:20,H305,NLP2 lab for TY CSE Division B Section ALL on Friday 08:30-10:20 in H305,2026-04-10
+t_15d668,WDAD4 lab,CSE,TY,B,ALL,WDAD4,lab,Friday,08:30-10:20,H204A,WDAD4 lab for TY CSE Division B Section ALL on Friday 08:30-10:20 in H204A,2026-04-10
+t_6377d0,WDAD5 lab,CSE,TY,B,ALL,WDAD5,lab,Friday,08:30-10:20,H204B,WDAD5 lab for TY CSE Division B Section ALL on Friday 08:30-10:20 in H204B,2026-04-10
+t_382f60,PEC lab,CSE,TY,B,ALL,PEC,lab,Friday,10:30-12:20,,PEC lab for TY CSE Division B Section ALL on Friday 10:30-12:20 in various/none,2026-04-10
+t_44debe,PROJECT lab,CSE,TY,B,ALL,PROJECT,lab,Friday,13:15-15:05,,PROJECT lab for TY CSE Division B Section ALL on Friday 13:15-15:05 in various/none,2026-04-10
+t_68fe94,WDAD4 lab,CSE,TY,B,ALL,WDAD4,lab,Friday,15:10-16:50,H204A,WDAD4 lab for TY CSE Division B Section ALL on Friday 15:10-16:50 in H204A,2026-04-10
+t_31b6f5,WDAD5 lab,CSE,TY,B,ALL,WDAD5,lab,Friday,15:10-16:50,H204B,WDAD5 lab for TY CSE Division B Section ALL on Friday 15:10-16:50 in H204B,2026-04-10
+t_b4d82f,GUEST TALK lab,CSE,TY,B,ALL,GUEST TALK,lab,Saturday,08:30-10:20,,GUEST TALK lab for TY CSE Division B Section ALL on Saturday 08:30-10:20 in various/none,2026-04-10
+t_fdcabc,WDAD2 lab,CSE,TY,B,ALL,WDAD2,lab,Saturday,10:30-12:20,H304,WDAD2 lab for TY CSE Division B Section ALL on Saturday 10:30-12:20 in H304,2026-04-10
+t_68907e,WDAD2 lab,CSE,TY,B,ALL,WDAD2,lab,Saturday,13:15-15:05,H304,WDAD2 lab for TY CSE Division B Section ALL on Saturday 13:15-15:05 in H304,2026-04-10
+t_b8aee9,LIBRARY lab,CSE,TY,B,ALL,LIBRARY,lab,Saturday,15:10-16:50,,LIBRARY lab for TY CSE Division B Section ALL on Saturday 15:10-16:50 in various/none,2026-04-10
