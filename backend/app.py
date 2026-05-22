@@ -146,10 +146,11 @@ def extract_slots(query: str):
         "type": None
     }
 
-    # Branch
-    for b in ["cse", "se", "aids", "civil", "entc"]:
+    # Branch — match longest first so "cse" doesn't get overwritten by "se"
+    for b in ["cse", "aids", "civil", "entc", "se"]:
         if re.search(rf"\b{b}\b", q):
             slots["branch"] = b.upper()
+            break
 
     # Year
     for y in YEARS:
